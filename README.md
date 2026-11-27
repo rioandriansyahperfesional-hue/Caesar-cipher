@@ -174,6 +174,7 @@ The Caesar cipher is **for learning and fun only**. It is **not secure** for pro
 
 <div align="center">
 
-⭐ If you found this project helpful, consider giving it a star!
+⭐ If you found this project helpful, consider giving it a star! 
+i-it's not like i like you or something. humph >/////<
 
 </div>
